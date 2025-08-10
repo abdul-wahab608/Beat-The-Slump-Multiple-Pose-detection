@@ -1,0 +1,47 @@
+# Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+env/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model files
+*.pt
+*.onnx
+*.weights
+
+# Video and image outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+
+# Output folders
+runs/
+output/
+results/
+
+# Config or secrets
+*.env
+config.yaml
+config.json
+
+# Temporary files
+*.tmp
+*.bak
